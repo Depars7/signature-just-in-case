@@ -1,3 +1,11 @@
+"""Write the entry line to entry.txt in the output directory.
+
+The line is fixed text: no input, no randomness, no network.
+Running this twice produces byte-identical output.
+The output directory comes from MAKEFUN_OUTPUT_DIR when set,
+and defaults to /output, where the grader reads entry.txt.
+"""
+
 import os
 
 LINE = "My AI coworker confessed it has been practicing my signature, just in case."
